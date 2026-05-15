@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-primary: #72D656;
+  --color-primary-dark: #5ab843;
+  --color-secondary: #1A1A1A;
+  --color-secondary-light: #333333;
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+}
+
+/* Custom Utilities */
+.section-padding {
+  @apply py-10;
+}
+
+.btn-primary {
+  @apply bg-primary text-secondary font-bold py-3 px-8 rounded-md transition-all duration-300 transform hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-secondary font-bold py-3 px-8 rounded-md transition-all duration-300;
+}
+
+.card-shadow {
+  @apply shadow-lg;
+}
+
+.card-shadow:hover {
+  @apply shadow-2xl;
+}
+
+@keyframes subtle-zoom {
+  0% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-subtle-zoom {
+  animation: subtle-zoom 10s ease-out forwards;
+}
+
+@keyframes fade-in-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-down {
+  animation: fade-in-down 0.3s ease-out;
+}
